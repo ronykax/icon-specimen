@@ -2,7 +2,7 @@
 
 /*
  * All visual styling lives in these tokens and the primitives in
- * src/components (card, skeleton, button, input, badge, switch).
+ * src/components (card, skeleton, button, badge, switch).
  * Restyle the whole page by editing them.
  */
 :root {
