@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/*
+ * All visual styling lives in these tokens and the primitives in
+ * src/components (card, skeleton, button, input, badge, switch).
+ * Restyle the whole page by editing them.
+ */
+:root {
+  --font: ui-sans-serif, system-ui, sans-serif;
+
+  --bg: #f4f4f5;
+  --surface: #ffffff;
+  --fill: #f0f0f2;
+  --fill-strong: #e4e4e7;
+  --border: #e4e4e7;
+  --fg: #18181b;
+  --fg-muted: #71717a;
+
+  --accent: #2563eb;
+  --accent-fg: #ffffff;
+  --danger: #dc2626;
+  --success: #16a34a;
+  --warning: #d97706;
+  --info: #2563eb;
+
+  --r-card: 16px;
+  --r-control: 10px;
+  --r-pill: 9999px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111113;
+    --surface: #19191c;
+    --fill: #232327;
+    --fill-strong: #2f2f34;
+    --border: #26262b;
+    --fg: #f4f4f5;
+    --fg-muted: #a1a1aa;
+
+    --accent: #3b82f6;
+    --danger: #f87171;
+    --success: #4ade80;
+    --warning: #fbbf24;
+    --info: #60a5fa;
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font);
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fill: var(--fill);
+  --color-fill-strong: var(--fill-strong);
+  --color-border: var(--border);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+
+  --radius-card: var(--r-card);
+  --radius-control: var(--r-control);
+  --radius-pill: var(--r-pill);
+}
+
+body {
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  color: var(--fg);
+  background: var(--bg);
+}
